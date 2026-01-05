@@ -7,7 +7,7 @@ type NavigationItemProps = React.InputHTMLAttributes<HTMLInputElement> & {
 };
 
 export const NavigationItem = React.forwardRef<HTMLInputElement, NavigationItemProps>(
-    ({isChecked = false, onCheckedChange, ...props}, ref) => {
+    ({isChecked = false, onCheckedChange, ...props}) => {
 
         const handleCheckedChange = (e: React.ChangeEvent<HTMLInputElement>) => {
             const value = e.target.checked;
